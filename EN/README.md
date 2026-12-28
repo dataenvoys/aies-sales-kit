@@ -22,7 +22,7 @@ The links below use suggested filenames for the English editions. Upload the PDF
 ## How to use these materials
 
 - **First contact with a business decision-maker:** start with the business one-pager.
-- **Product meeting or demonstration:** use the presentation, then select a relevant agent council use case.
+- **Product meeting or demonstration:** use the presentation (PDF or slideshow), then select a relevant agent council use case.
 - **Discussion with an AI leader:** share the AI leaders one-pager.
 - **IT or security review:** share the IT and security one-pager.
 - **Analysis of large document collections:** use the Turbo Search — Document Analytics Module leaflet.
