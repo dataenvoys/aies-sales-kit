@@ -7,9 +7,9 @@ Repozytorium zawiera prezentację i ulotki wspierające rozmowy z klientami o **
 |Materiał|Odbiorca i zastosowanie|Język|
 |-|-|-|
 |[Prezentacja AI Envoy Sphere](AIES-presentation-pl-v8.pdf)|Przekrojowa prezentacja platformy, jej możliwości i zastosowań. Przydatna podczas spotkania sprzedażowego lub demonstracji.|Polski|
-|[One-pager dla biznesu](AIES-one-pager-business-pl-v6.pdf)|Krótkie przedstawienie wartości dla decydentów: praca z wiedzą, wsparcie decyzji, kontrola dostępu, jakości i kosztów.|Polski|
-|[One-pager dla liderów AI](AIES-one-pager-AI-leaders-pl-v6.pdf)|Materiał dla osób tworzących agentów: konfiguracja, wiedza firmowa, rady agentów, integracje i kontrola jakości.|Polski|
-|[One-pager dla IT i bezpieczeństwa](AIES-one-pager-IT-security-pl-v6.pdf)|Materiał o wdrożeniu w Azure, rolach i uprawnieniach, politykach, monitoringu oraz utrzymaniu.|Polski|
+|[One-pager dla biznesu](AIES-one-pager-business-pl-v8.pdf)|Krótkie przedstawienie wartości dla decydentów: praca z wiedzą, wsparcie decyzji, kontrola dostępu, jakości i kosztów.|Polski|
+|[One-pager dla liderów AI](AIES-one-pager-AI-leaders-pl-v8.pdf)|Materiał dla osób tworzących agentów: konfiguracja, wiedza firmowa, rady agentów, integracje i kontrola jakości.|Polski|
+|[One-pager dla IT i bezpieczeństwa](AIES-one-pager-IT-security-pl-v8.pdf)|Materiał o wdrożeniu w Azure, rolach i uprawnieniach, politykach, monitoringu oraz utrzymaniu.|Polski|
 |[Przypadki użycia rad agentów](AIES-leaflet-use-cases-for-an-agent-council-pl%281%29.pdf)|Sześć przykładów: RFP i oferty, umowy, reklamacje, IT i bezpieczeństwo, wiedza firmowa oraz wsparcie zarządzania.|Polski|
 |[Turbo Search — Moduł Analityki Dokumentowej](AIES-turbo-search-one-pager-pl.pdf)|Opis przekształcania zbiorów dokumentów w dane strukturalne, raportowania i przekazywania danych agentom AI.|Polski|
 
@@ -23,7 +23,7 @@ Repozytorium zawiera prezentację i ulotki wspierające rozmowy z klientami o **
 
 ## Aktualizacja materiałów
 
-Przed udostępnieniem klientowi sprawdź aktualność informacji produktowych. Po dodaniu lub zastąpieniu dokumentu zaktualizuj jego opis i link w tabeli powyżej. Jeśli nazwa pliku lub lokalizacja w repozytorium się zmieni, popraw również ścieżkę w linku.
+Przed udostępnieniem klientowi sprawdź aktualność informacji produktowych.
 
 ## Kontakt
 
