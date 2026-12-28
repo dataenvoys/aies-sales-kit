@@ -16,7 +16,7 @@ Repozytorium zawiera prezentację i ulotki wspierające rozmowy z klientami o **
 ## Jak korzystać z materiałów?
 
 * **Pierwsza rozmowa z decydentem:** rozpocznij od one-pagera dla biznesu.
-* **Spotkanie produktowe lub demo:** wykorzystaj prezentację, a następnie dobierz przykład z ulotki o radach agentów.
+* **Spotkanie produktowe lub demo:** wykorzystaj prezentację (plik PDF lub pokaz slajdów), a następnie dobierz przykład z ulotki o radach agentów.
 * **Rozmowa z liderem AI:** prześlij one-pager dla liderów AI.
 * **Rozmowa z IT lub bezpieczeństwem:** prześlij one-pager dla IT i bezpieczeństwa.
 * **Analiza dużych zbiorów dokumentów:** pokaż materiał o Turbo Search i Module Analityki Dokumentowej.
