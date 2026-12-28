@@ -12,7 +12,7 @@ The links below use suggested filenames for the English editions. Upload the PDF
 
 | Resource | Audience and purpose |
 |---|---|
-| [AI Envoy Sphere presentation](AIES-presentation-en-v6.pdf) | A comprehensive introduction to the platform, its capabilities and applications. Suitable for sales meetings and product demonstrations. |
+| [AI Envoy Sphere presentation](AIES-presentation-en-v8.pdf) | A comprehensive introduction to the platform, its capabilities and applications. Suitable for sales meetings and product demonstrations. |
 | [Business one-pager](AIES-one-pager-business-en-v6.pdf) | A concise overview for business decision-makers: working with company knowledge, supporting decisions, and managing access, answer quality and costs. |
 | [AI leaders one-pager](AIES-one-pager-AI-leaders-en-v6.pdf) | For teams building AI agents: configuration, company knowledge, agent councils, integrations and quality evaluation. |
 | [IT and security one-pager](AIES-one-pager-IT-security-en-v6.pdf) | Azure deployment, roles and permissions, policies, monitoring and platform operations. |
