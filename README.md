@@ -6,7 +6,7 @@ Repozytorium zawiera prezentację i ulotki wspierające rozmowy z klientami o **
 
 |Materiał|Odbiorca i zastosowanie|Język|
 |-|-|-|
-|[Prezentacja AI Envoy Sphere](AIES-presentation-pl-v6.pdf)|Przekrojowa prezentacja platformy, jej możliwości i zastosowań. Przydatna podczas spotkania sprzedażowego lub demonstracji.|Polski|
+|[Prezentacja AI Envoy Sphere](AIES-presentation-pl-v8.pdf)|Przekrojowa prezentacja platformy, jej możliwości i zastosowań. Przydatna podczas spotkania sprzedażowego lub demonstracji.|Polski|
 |[One-pager dla biznesu](AIES-one-pager-business-pl-v6.pdf)|Krótkie przedstawienie wartości dla decydentów: praca z wiedzą, wsparcie decyzji, kontrola dostępu, jakości i kosztów.|Polski|
 |[One-pager dla liderów AI](AIES-one-pager-AI-leaders-pl-v6.pdf)|Materiał dla osób tworzących agentów: konfiguracja, wiedza firmowa, rady agentów, integracje i kontrola jakości.|Polski|
 |[One-pager dla IT i bezpieczeństwa](AIES-one-pager-IT-security-pl-v6.pdf)|Materiał o wdrożeniu w Azure, rolach i uprawnieniach, politykach, monitoringu oraz utrzymaniu.|Polski|
