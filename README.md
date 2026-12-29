@@ -21,6 +21,8 @@ Repozytorium zawiera prezentację i ulotki wspierające rozmowy z klientami o **
 * **Rozmowa z IT lub bezpieczeństwem:** prześlij one-pager dla IT i bezpieczeństwa.
 * **Analiza dużych zbiorów dokumentów:** pokaż materiał o Turbo Search i Module Analityki Dokumentowej.
 
+Dodatkowe materiały wideo: w zależności od kontekstu rozmowy i zainteresowań odbiorcy możesz również udostępnić odpowiednie filmy z kanału YouTube Data Envoys, które uzupełniają materiały i pomagają lepiej zaprezentować możliwości rozwiązań. Link do kanału: https://www.youtube.com/@DataEnvoys
+
 ## Aktualizacja materiałów
 
 Przed udostępnieniem klientowi sprawdź aktualność informacji produktowych.
