@@ -27,6 +27,8 @@ The links below use suggested filenames for the English editions. Upload the PDF
 - **IT or security review:** share the IT and security one-pager.
 - **Analysis of large document collections:** use the Turbo Search — Document Analytics Module leaflet.
 
+Additional Video Resources: Depending on the conversation context and the recipient’s interests, you can also share relevant videos from the Data Envoys YouTube channel. These videos complement the materials and help showcase the capabilities of our solutions. YouTube channel: https://www.youtube.com/@DataEnvoys
+
 ## Keeping materials up to date
 
 Before sharing a document with a customer, check that its product information is current.
